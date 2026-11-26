@@ -1,1 +1,1 @@
-# LuxoGram-Site
+https://luxscerc.github.io/LuxoGram/
